@@ -1,0 +1,72 @@
+{
+ "slug": "vlachogianni-angeliki",
+ "archetype": "clinic",
+ "signature": "sig-rings-30ff8a",
+ "motif": "rings",
+ "palette": {
+  "ink": "#0f1724",
+  "paper": "#f8fafc",
+  "accentSource": "#0e7490",
+  "accentOnLight": "#0e7490",
+  "accentOnDark": "#4292a8"
+ },
+ "contrast": [
+  {
+   "pair": "ink/paper",
+   "ratio": 17.18,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "paper/ink",
+   "ratio": 17.18,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "accentOnLight/paper",
+   "ratio": 5.12,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "paper/accentOnLight",
+   "ratio": 5.12,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "ink/soft",
+   "ratio": 15.72,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "accentOnDark/ink",
+   "ratio": 5.06,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "body66/paper",
+   "ratio": 5.7,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "body62/ink",
+   "ratio": 7.97,
+   "min": 4.5,
+   "pass": true
+  },
+  {
+   "pair": "body76/paper",
+   "ratio": 8.12,
+   "min": 4.5,
+   "pass": true
+  }
+ ],
+ "contrastPass": true,
+ "builtAt": "2026-11-20T20:22:12.697Z",
+ "bytes": 28500
+}
